@@ -1,0 +1,320 @@
+/* ── Dashboard Layout ─────────────────────────── */
+.dash-root {
+  display: flex;
+  min-height: 100vh;
+  background: #0f1117;
+  color: #e8eaf0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.dash-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #0f1117;
+  color: #aab;
+  gap: 1rem;
+}
+
+.dash-spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #2a2d3a;
+  border-top-color: #6c63ff;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ── Sidebar ──────────────────────────────────── */
+.dash-sidebar {
+  width: 220px;
+  min-height: 100vh;
+  background: #13151f;
+  border-right: 1px solid #1e2130;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1rem;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.dash-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 2.5rem;
+  padding-left: 0.5rem;
+}
+
+.dash-logo-icon { font-size: 1.5rem; }
+
+.dash-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  flex: 1;
+}
+
+.dash-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  color: #8890a8;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+}
+
+.dash-nav-item:hover,
+.dash-nav-item.active {
+  background: #1e2235;
+  color: #fff;
+}
+
+.dash-nav-item.active {
+  color: #6c63ff;
+  font-weight: 600;
+}
+
+.dash-logout {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  background: none;
+  border: none;
+  color: #e05c5c;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s;
+  width: 100%;
+}
+
+.dash-logout:hover { background: #2a1a1a; }
+
+/* ── Main Content ─────────────────────────────── */
+.dash-main {
+  flex: 1;
+  padding: 2rem 2.5rem;
+  overflow-y: auto;
+}
+
+.dash-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+}
+
+.dash-welcome {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 0.25rem;
+}
+
+.dash-subtext {
+  color: #6b7280;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.dash-upload-btn {
+  background: #6c63ff;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.4rem;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.1s;
+  display: inline-block;
+}
+
+.dash-upload-btn:hover {
+  background: #574fd6;
+  transform: translateY(-1px);
+}
+
+/* ── Stats ────────────────────────────────────── */
+.dash-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.dash-stat-card {
+  background: #13151f;
+  border: 1px solid #1e2130;
+  border-radius: 14px;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: border-color 0.2s;
+}
+
+.dash-stat-card:hover { border-color: #6c63ff44; }
+
+.dash-stat-icon { font-size: 1.8rem; }
+
+.dash-stat-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0;
+}
+
+.dash-stat-label {
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+/* ── Resume List ──────────────────────────────── */
+.dash-section { margin-bottom: 2rem; }
+
+.dash-section-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ccd;
+  margin-bottom: 1rem;
+}
+
+.dash-empty {
+  text-align: center;
+  padding: 3rem;
+  background: #13151f;
+  border: 1px dashed #2a2d3a;
+  border-radius: 14px;
+  color: #6b7280;
+}
+
+.dash-empty-icon { font-size: 3rem; margin-bottom: 0.5rem; }
+
+.dash-resume-list { display: flex; flex-direction: column; gap: 0.75rem; }
+
+.dash-resume-card {
+  background: #13151f;
+  border: 1px solid #1e2130;
+  border-radius: 14px;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  transition: border-color 0.2s, transform 0.15s;
+}
+
+.dash-resume-card:hover {
+  border-color: #6c63ff44;
+  transform: translateY(-1px);
+}
+
+.dash-resume-info { display: flex; align-items: center; gap: 1rem; flex: 1; }
+
+.dash-resume-icon {
+  font-size: 2rem;
+  background: #1e2235;
+  padding: 0.5rem;
+  border-radius: 10px;
+}
+
+.dash-resume-name {
+  font-weight: 600;
+  color: #e8eaf0;
+  margin: 0 0 0.2rem;
+  font-size: 0.95rem;
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dash-resume-date {
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin: 0 0 0.15rem;
+}
+
+.dash-resume-role {
+  font-size: 0.82rem;
+  color: #6c63ff;
+  margin: 0;
+}
+
+/* Score ring */
+.dash-resume-score-wrap { text-align: center; min-width: 70px; }
+
+.dash-score-ring {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 3px solid var(--score-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1rem;
+  margin: 0 auto 0.25rem;
+}
+
+.dash-score-label { font-size: 0.75rem; font-weight: 600; }
+
+/* Actions */
+.dash-resume-actions { display: flex; gap: 0.5rem; align-items: center; }
+
+.dash-action-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+  transition: all 0.2s;
+  display: inline-block;
+}
+
+.dash-action-btn.view {
+  background: #1e2235;
+  color: #6c63ff;
+  border: 1px solid #6c63ff44;
+}
+
+.dash-action-btn.view:hover { background: #6c63ff; color: #fff; }
+
+.dash-action-btn.delete {
+  background: #2a1a1a;
+  color: #e05c5c;
+  border: 1px solid #e05c5c33;
+}
+
+.dash-action-btn.delete:hover { background: #e05c5c; color: #fff; }
+
+/* ── Responsive ───────────────────────────────── */
+@media (max-width: 900px) {
+  .dash-sidebar { display: none; }
+  .dash-stats { grid-template-columns: repeat(2, 1fr); }
+  .dash-main { padding: 1.5rem; }
+}
+
+@media (max-width: 600px) {
+  .dash-stats { grid-template-columns: 1fr 1fr; }
+  .dash-resume-card { flex-wrap: wrap; }
+  .dash-header { flex-direction: column; gap: 1rem; }
+}

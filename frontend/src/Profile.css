@@ -1,0 +1,271 @@
+.profile-root {
+  display: flex;
+  min-height: 100vh;
+  background: #0f1117;
+  color: #e8eaf0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.profile-sidebar {
+  width: 260px;
+  min-height: 100vh;
+  background: #13151f;
+  border-right: 1px solid #1e2130;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1rem;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.dash-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 2.5rem;
+  padding-left: 0.5rem;
+}
+
+.dash-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.dash-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+  color: #8890a8;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+}
+
+.dash-nav-item:hover,
+.dash-nav-item.active {
+  background: #1e2235;
+  color: #6c63ff;
+  font-weight: 600;
+}
+
+.profile-main {
+  flex: 1;
+  padding: 3rem;
+  width: 100%;
+}
+
+.profile-header {
+  margin-bottom: 2rem;
+}
+
+.profile-header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+.profile-header p {
+  color: #aab;
+  margin-top: 0.75rem;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 1.5rem;
+}
+
+.profile-card {
+  background: #13151f;
+  border: 1px solid #1e2130;
+  border-radius: 18px;
+  padding: 1.5rem;
+}
+
+.summary-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.profile-summary-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.profile-label {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+}
+
+.profile-meta {
+  color: #aab;
+  margin-top: 0.5rem;
+}
+
+.profile-badge {
+  min-width: 72px;
+  padding: 0.8rem 0.9rem;
+  border-radius: 999px;
+  background: #1e2235;
+  color: #6c63ff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.profile-pill-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+.profile-pill {
+  background: #0f1117;
+  border: 1px solid #1e2130;
+  border-radius: 14px;
+  padding: 1rem;
+}
+
+.profile-pill p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.8rem;
+}
+
+.profile-pill strong {
+  display: block;
+  margin-top: 0.55rem;
+  font-size: 1.3rem;
+}
+
+.profile-summary-block {
+  background: #0f1117;
+  border: 1px solid #1e2130;
+  border-radius: 14px;
+  padding: 1rem;
+}
+
+.form-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-form-header h2 {
+  margin: 0;
+}
+
+.profile-form-header p {
+  color: #aab;
+  margin: 0.5rem 0 0;
+}
+
+.profile-form {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-row label {
+  color: #aab;
+  font-size: 0.85rem;
+}
+
+.form-row input,
+.form-row textarea,
+.form-row select {
+  border: 1px solid #1e2130;
+  background: #0f1117;
+  color: #e8eaf0;
+  border-radius: 12px;
+  padding: 0.9rem 1rem;
+}
+
+.form-row input:focus,
+.form-row textarea:focus,
+.form-row select:focus {
+  outline: none;
+  border-color: #6c63ff;
+}
+
+.form-grid-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.profile-success,
+.profile-error {
+  border-radius: 14px;
+  padding: 0.95rem 1rem;
+  font-size: 0.95rem;
+}
+
+.profile-success {
+  background: rgba(108, 99, 255, 0.12);
+  border: 1px solid rgba(108, 99, 255, 0.22);
+  color: #c8c6ff;
+}
+
+.profile-error {
+  background: rgba(224, 92, 92, 0.12);
+  border: 1px solid rgba(224, 92, 92, 0.24);
+  color: #f5a5a5;
+}
+
+.profile-save-btn {
+  border: none;
+  border-radius: 12px;
+  padding: 0.95rem 1rem;
+  background: #6c63ff;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.profile-save-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.profile-loading {
+  color: #aab;
+  font-size: 1rem;
+}
+
+@media (max-width: 980px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .profile-sidebar {
+    display: none;
+  }
+
+  .profile-main {
+    padding: 1.5rem;
+  }
+
+  .form-grid-two {
+    grid-template-columns: 1fr;
+  }
+}
